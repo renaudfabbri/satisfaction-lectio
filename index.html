@@ -27,41 +27,25 @@
   }
   .wrap{max-width:680px;margin:0 auto;padding:0 18px}
   header.hero{text-align:center;padding:46px 18px 30px}
-  .badge{
-    display:inline-block;font-weight:800;letter-spacing:.14em;font-size:.72rem;
+  .badge{display:inline-block;font-weight:800;letter-spacing:.14em;font-size:.72rem;
     text-transform:uppercase;color:var(--accent-d);background:#E4F0ED;
-    border:1px solid #CFE5E0;padding:7px 16px;border-radius:999px;
-  }
-  h1{
-    font-family:'Fraunces',serif;font-weight:600;
-    font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.1;
-    margin:18px 0 6px;color:var(--ink);
-  }
+    border:1px solid #CFE5E0;padding:7px 16px;border-radius:999px;}
+  h1{font-family:'Fraunces',serif;font-weight:600;
+    font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.1;margin:18px 0 6px;color:var(--ink);}
   .hero p{color:var(--ink-soft);font-size:1.05rem;margin:0}
   .smiles{font-size:1.7rem;letter-spacing:.3em;margin-top:14px}
-  .card{
-    background:var(--card);border:1px solid var(--line);
-    border-radius:var(--radius);box-shadow:var(--shadow);
-    padding:24px 22px;margin:18px 0;
-  }
-  .sec-title{
-    display:flex;align-items:center;gap:12px;
-    font-family:'Fraunces',serif;font-weight:600;
-    font-size:1.3rem;margin:0 0 4px;color:var(--accent-d);
-  }
-  .sec-num{
-    flex:0 0 auto;width:34px;height:34px;border-radius:50%;
-    background:var(--accent);color:#fff;display:grid;place-items:center;
-    font-family:'Nunito';font-weight:800;font-size:1.05rem;
-  }
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:24px 22px;margin:18px 0;}
+  .sec-title{display:flex;align-items:center;gap:12px;font-family:'Fraunces',serif;
+    font-weight:600;font-size:1.3rem;margin:0 0 4px;color:var(--accent-d);}
+  .sec-num{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--accent);
+    color:#fff;display:grid;place-items:center;font-family:'Nunito';font-weight:800;font-size:1.05rem;}
   .sec-sub{color:var(--ink-soft);margin:2px 0 14px;font-size:.96rem}
   .field label{font-weight:700;display:block;margin-bottom:6px}
   .field .opt{font-weight:600;color:var(--ink-soft);font-size:.85rem}
-  input[type=text],input[type=date],textarea{
-    width:100%;font-family:inherit;font-size:1.05rem;color:var(--ink);
-    background:#FCFAF4;border:2px solid var(--line);border-radius:14px;
-    padding:13px 14px;outline:none;transition:border-color .15s,background .15s;
-  }
+  input[type=text],input[type=date],textarea{width:100%;font-family:inherit;font-size:1.05rem;
+    color:var(--ink);background:#FCFAF4;border:2px solid var(--line);border-radius:14px;
+    padding:13px 14px;outline:none;transition:border-color .15s,background .15s;}
   input:focus,textarea:focus{border-color:var(--accent);background:#fff}
   textarea{min-height:96px;resize:vertical}
   .row2{display:flex;gap:14px;flex-wrap:wrap}
@@ -70,12 +54,9 @@
   .qrow:first-of-type{border-top:none}
   .qtext{font-weight:700;margin-bottom:12px;font-size:1.06rem}
   .choices{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-  .choice{
-    cursor:pointer;border:2px solid var(--line);border-radius:16px;
-    background:#FCFAF4;padding:12px 6px;text-align:center;
-    transition:transform .12s,border-color .15s,background .15s,box-shadow .15s;
-    user-select:none;
-  }
+  .choice{cursor:pointer;border:2px solid var(--line);border-radius:16px;background:#FCFAF4;
+    padding:12px 6px;text-align:center;
+    transition:transform .12s,border-color .15s,background .15s,box-shadow .15s;user-select:none;}
   .choice:active{transform:scale(.97)}
   .choice .emoji{font-size:2rem;display:block;line-height:1}
   .choice .lbl{font-weight:700;font-size:.95rem;margin-top:6px;display:block;color:var(--ink-soft)}
@@ -88,12 +69,9 @@
   .qrow.missing{background:var(--non-bg);border-radius:14px;padding:14px;border-top:none;animation:nudge .4s}
   @keyframes nudge{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
   .submit-wrap{text-align:center;margin-top:26px}
-  button.send{
-    font-family:'Nunito';font-weight:800;font-size:1.2rem;color:#fff;
-    background:var(--accent);border:none;border-radius:16px;
-    padding:18px 40px;cursor:pointer;box-shadow:0 8px 22px rgba(21,117,106,.32);
-    transition:transform .12s,background .15s;
-  }
+  button.send{font-family:'Nunito';font-weight:800;font-size:1.2rem;color:#fff;
+    background:var(--accent);border:none;border-radius:16px;padding:18px 40px;cursor:pointer;
+    box-shadow:0 8px 22px rgba(21,117,106,.32);transition:transform .12s,background .15s;}
   button.send:hover{background:var(--accent-d)}
   button.send:active{transform:scale(.97)}
   button.send:disabled{opacity:.6;cursor:wait}
@@ -106,11 +84,8 @@
   .thanks h2{font-family:'Fraunces',serif;font-weight:600;font-size:2rem;margin:18px 0 8px;color:var(--accent-d)}
   .thanks p{color:var(--ink-soft);font-size:1.1rem;margin:0 auto;max-width:420px}
   .retry{margin-top:24px}
-  .retry button{
-    font-family:'Nunito';font-weight:700;font-size:1rem;color:var(--accent-d);
-    background:#fff;border:2px solid var(--accent);border-radius:14px;
-    padding:12px 26px;cursor:pointer;
-  }
+  .retry button{font-family:'Nunito';font-weight:700;font-size:1rem;color:var(--accent-d);
+    background:#fff;border:2px solid var(--accent);border-radius:14px;padding:12px 26px;cursor:pointer;}
   footer{text-align:center;color:var(--ink-soft);font-size:.8rem;margin-top:30px}
 </style>
 </head>
@@ -123,7 +98,6 @@
     <p>Répondez en cochant la réponse qui vous correspond le mieux.</p>
     <div class="smiles">😊 😐 🙁</div>
   </header>
- 
   <div class="wrap">
     <section class="card">
       <div class="row2">
@@ -137,19 +111,16 @@
         </div>
       </div>
     </section>
- 
     <section class="card">
       <div class="sec-title"><span class="sec-num">1</span> Votre ressenti général</div>
       <div class="sec-sub">Comment vous sentez-vous après cette formation&nbsp;?</div>
       <div id="grp1"></div>
     </section>
- 
     <section class="card">
       <div class="sec-title"><span class="sec-num">2</span> Sur la formation</div>
       <div class="sec-sub">Que pensez-vous des cours et des formateurs&nbsp;?</div>
       <div id="grp2"></div>
     </section>
- 
     <section class="card">
       <div class="sec-title"><span class="sec-num">3</span> Ce que vous avez préféré</div>
       <div class="field">
@@ -157,7 +128,6 @@
         <textarea id="aime" placeholder="Écrivez ici…"></textarea>
       </div>
     </section>
- 
     <section class="card">
       <div class="sec-title"><span class="sec-num">4</span> Ce qui pourrait être mieux</div>
       <div class="field">
@@ -165,7 +135,6 @@
         <textarea id="ameliorer" placeholder="Écrivez ici…"></textarea>
       </div>
     </section>
- 
     <div class="submit-wrap">
       <button class="send" id="sendBtn">Envoyer mes réponses</button>
       <div class="note">Vos réponses sont anonymes. Le nom n'est pas obligatoire.</div>
@@ -186,14 +155,15 @@
   <div class="thanks">
     <div class="big">📡</div>
     <h2>Envoi impossible</h2>
-    <p>Vérifiez votre connexion internet, puis réessayez. Vos réponses ne sont pas perdues.</p>
+    <p>Vérifiez votre connexion internet, puis réessayez.<br>Vos réponses ne sont pas perdues.</p>
     <div class="retry"><button id="retryBtn">Réessayer</button></div>
   </div>
 </div>
  
 <script>
-/* URL de l'application Google Apps Script */
-var ENDPOINT_URL = "https://script.google.com/macros/s/AKfycbwR2nRPlkC4ArLNCSjhygn89I5sFdcyGuV3ikH_f65AkMf8EtI8aSrNKsCjrQajtyy8SA/exec";
+/* ── À remplacer par votre URL Formspree après inscription ── */
+var ENDPOINT_URL = "https://formspree.io/f/mpqnnwwl";
+/* ─────────────────────────────────────────────────────────── */
  
 var QUESTIONS_1 = [
   {id:"q1", t:"Je suis content(e) d'avoir fait cette formation"},
@@ -213,109 +183,93 @@ var CHOICES = [
 ];
 var answers = {};
  
-function buildGroup(containerId, list){
-  var box = document.getElementById(containerId);
+function buildGroup(id, list){
+  var box = document.getElementById(id);
   list.forEach(function(q){
     var row = document.createElement("div");
-    row.className = "qrow"; row.id = "row-"+q.id;
+    row.className="qrow"; row.id="row-"+q.id;
     var txt = document.createElement("div");
-    txt.className = "qtext"; txt.textContent = q.t;
+    txt.className="qtext"; txt.textContent=q.t;
     row.appendChild(txt);
-    var ch = document.createElement("div");
-    ch.className = "choices";
+    var ch = document.createElement("div"); ch.className="choices";
     CHOICES.forEach(function(c){
       var b = document.createElement("div");
-      b.className = "choice";
-      b.setAttribute("role","button"); b.setAttribute("tabindex","0");
-      b.innerHTML = '<span class="emoji">'+c.emoji+'</span><span class="lbl">'+c.v+'</span>';
+      b.className="choice"; b.setAttribute("role","button"); b.setAttribute("tabindex","0");
+      b.innerHTML='<span class="emoji">'+c.emoji+'</span><span class="lbl">'+c.v+'</span>';
       function pick(){
-        answers[q.id] = c.v;
-        ch.querySelectorAll(".choice").forEach(function(el){
-          el.classList.remove("sel-oui","sel-moy","sel-non");
-        });
-        b.classList.add(c.cls);
-        row.classList.remove("missing");
+        answers[q.id]=c.v;
+        ch.querySelectorAll(".choice").forEach(function(el){el.classList.remove("sel-oui","sel-moy","sel-non");});
+        b.classList.add(c.cls); row.classList.remove("missing");
       }
-      b.addEventListener("click", pick);
-      b.addEventListener("keydown", function(e){
-        if(e.key===" "||e.key==="Enter"){e.preventDefault();pick();}
-      });
+      b.addEventListener("click",pick);
+      b.addEventListener("keydown",function(e){if(e.key===" "||e.key==="Enter"){e.preventDefault();pick();}});
       ch.appendChild(b);
     });
     row.appendChild(ch); box.appendChild(row);
   });
 }
- 
-buildGroup("grp1", QUESTIONS_1);
-buildGroup("grp2", QUESTIONS_2);
+buildGroup("grp1",QUESTIONS_1);
+buildGroup("grp2",QUESTIONS_2);
  
 (function(){
-  var d = new Date();
-  document.getElementById("date").value =
+  var d=new Date();
+  document.getElementById("date").value=
     d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 })();
  
 function showScreen(id){
   ["form","thanks","oops"].forEach(function(s){
-    document.getElementById(s).classList.toggle("on", s===id);
+    document.getElementById(s).classList.toggle("on",s===id);
   });
-  window.scrollTo({top:0, behavior:"smooth"});
-}
- 
-function collectPayload(){
-  var p = {
-    date:       document.getElementById("date").value || "",
-    nom:        document.getElementById("nom").value.trim(),
-    aime:       document.getElementById("aime").value.trim(),
-    ameliorer:  document.getElementById("ameliorer").value.trim()
-  };
-  QUESTIONS_1.concat(QUESTIONS_2).forEach(function(q){ p[q.id] = answers[q.id] || ""; });
-  return p;
+  window.scrollTo({top:0,behavior:"smooth"});
 }
  
 function validate(){
-  var all = QUESTIONS_1.concat(QUESTIONS_2), first = null;
+  var all=QUESTIONS_1.concat(QUESTIONS_2), first=null;
   all.forEach(function(q){
-    var row = document.getElementById("row-"+q.id);
-    if(!answers[q.id]){ row.classList.add("missing"); if(!first) first=row; }
-    else { row.classList.remove("missing"); }
+    var row=document.getElementById("row-"+q.id);
+    if(!answers[q.id]){row.classList.add("missing");if(!first)first=row;}
+    else{row.classList.remove("missing");}
   });
-  if(first){ first.scrollIntoView({behavior:"smooth",block:"center"}); return false; }
+  if(first){first.scrollIntoView({behavior:"smooth",block:"center"});return false;}
   return true;
 }
  
-var pendingPayload = null;
- 
-function doSend(){
-  var btn = document.getElementById("sendBtn");
-  btn.disabled = true; btn.textContent = "Envoi en cours…";
- 
-  /* Envoi en GET : contourne la redirection interne de Google Apps Script
-     qui faisait perdre le corps des requêtes POST. */
-  var params = new URLSearchParams();
-  Object.keys(pendingPayload).forEach(function(k){
-    params.append(k, pendingPayload[k]);
-  });
-  var url = ENDPOINT_URL + "?" + params.toString();
- 
-  fetch(url, {method:"GET", mode:"no-cors"})
-    .then(function(){ showScreen("thanks"); })
-    .catch(function(err){
-      console.error(err);
-      btn.disabled = false; btn.textContent = "Envoyer mes réponses";
-      showScreen("oops");
-    });
-}
- 
-document.getElementById("sendBtn").addEventListener("click", function(){
+document.getElementById("sendBtn").addEventListener("click",function(){
   if(!validate()) return;
-  pendingPayload = collectPayload();
-  doSend();
+  var btn=document.getElementById("sendBtn");
+  btn.disabled=true; btn.textContent="Envoi en cours…";
+ 
+  var payload={
+    date:       document.getElementById("date").value||"",
+    nom:        document.getElementById("nom").value.trim()||"(anonyme)",
+    q1:answers.q1||"", q2:answers.q2||"", q3:answers.q3||"",
+    q4:answers.q4||"", q5:answers.q5||"", q6:answers.q6||"", q7:answers.q7||"",
+    aime:       document.getElementById("aime").value.trim(),
+    ameliorer:  document.getElementById("ameliorer").value.trim()
+  };
+ 
+  fetch(ENDPOINT_URL,{
+    method:"POST",
+    headers:{"Content-Type":"application/json","Accept":"application/json"},
+    body:JSON.stringify(payload)
+  })
+  .then(function(r){return r.json();})
+  .then(function(data){
+    if(data.ok){ showScreen("thanks"); }
+    else{ throw new Error(data.error||"Erreur"); }
+  })
+  .catch(function(err){
+    console.error(err);
+    btn.disabled=false; btn.textContent="Envoyer mes réponses";
+    showScreen("oops");
+  });
 });
-document.getElementById("retryBtn").addEventListener("click", function(){
+ 
+document.getElementById("retryBtn").addEventListener("click",function(){
   showScreen("form");
-  var btn = document.getElementById("sendBtn");
-  btn.disabled = false; btn.textContent = "Envoyer mes réponses";
+  var btn=document.getElementById("sendBtn");
+  btn.disabled=false; btn.textContent="Envoyer mes réponses";
 });
 </script>
 </body>
